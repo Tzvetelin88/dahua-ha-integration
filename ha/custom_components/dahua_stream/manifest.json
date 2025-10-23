@@ -1,0 +1,11 @@
+{
+  "domain": "dahua_stream",
+  "name": "Dahua Stream",
+  "documentation": "https://github.com/username/dahua_stream",
+  "dependencies": [],
+  "codeowners": [],
+  "requirements": ["aiohttp", "yarl"],
+  "iot_class": "local_polling",
+  "version": "0.1.0",
+  "config_flow": true
+}

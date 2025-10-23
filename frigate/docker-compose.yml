@@ -1,0 +1,23 @@
+version: "3.9"
+
+services:
+  frigate:
+    container_name: frigate
+    image: ghcr.io/blakeblackshear/frigate:stable
+    restart: unless-stopped
+
+    shm_size: "512m"  # For smooth FFmpeg streaming
+
+    ports:
+      - "5000:5000"   # Frigate UI
+      - "8554:8554"   # RTSP restream
+      - "8555:8555/tcp"
+      - "8555:8555/udp"
+
+    volumes:
+      - ./config:/config
+      - ./media:/media
+      - /etc/localtime:/etc/localtime:ro
+
+    environment:
+      - FRIGATE_RTSP_PASSWORD=changeme  # optional if using restream

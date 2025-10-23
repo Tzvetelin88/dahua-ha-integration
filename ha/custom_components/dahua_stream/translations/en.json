@@ -1,0 +1,26 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to Dahua Camera",
+        "description": "Set up a Dahua camera to stream video in Home Assistant.",
+        "data": {
+          "username": "Username",
+          "password": "Password",
+          "address": "IP Address or Hostname",
+          "port": "HTTP Port",
+          "rtsp_port": "RTSP Port",
+          "channel": "Camera Channel (1 for standalone cameras, channel number for NVRs)",
+          "fps": "Frames Per Second (for MJPEG streaming)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect to the camera. Please check your credentials and network connection.",
+      "unknown": "Unexpected error occurred."
+    },
+    "abort": {
+      "already_configured": "This camera is already configured."
+    }
+  }
+}
